@@ -3,7 +3,7 @@ import pandas as pd
 import matplotlib.pyplot as plt
 
 
-st.title("QUẢN LÝ ĐIỀM SINH VIÊN-")
+st.title("QUẢN LÝ ĐIểM SINH VIÊN-")
 
 # 1. Dữ liệu 10 sinh viên
 data = {
@@ -89,4 +89,5 @@ st.pyplot(fig)
 
 # Nguyễn Ngọc Thảo stt 40
 st.markdown("---")
-st.markdown("<small style='color: gray;'>Người thực hiện: Nguyễn Ngọc Thảo | MSSV: 40</small>", unsafe_allowed_html=True)
+st.markdown("---")
+st.caption("Người thực hiện: Nguyễn Ngọc Thảo | MSSV: 40")
